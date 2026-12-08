@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300">
+  <rect width="800" height="300" fill="#101520"/>
+  <circle cx="630" cy="140" r="82" fill="none" stroke="#4da6ff" stroke-width="2" opacity="0.5"/>
+  <circle cx="630" cy="140" r="54" fill="#1d2b44" stroke="#4da6ff" stroke-width="2"/>
+  <polygon points="180,65 202,125 266,125 214,162 234,222 180,185 126,222 146,162 94,125 158,125" fill="none" stroke="#c99a3c" stroke-width="4"/>
+  <text x="180" y="262" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#eceff4" text-anchor="middle" letter-spacing="2">WING I: GALACTIC CAMPAIGN</text>
+</svg>

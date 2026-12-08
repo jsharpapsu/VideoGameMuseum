@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300">
+  <rect width="800" height="300" fill="#12171c"/>
+  <path d="M0,220 Q200,150 400,210 T800,180 L800,300 L0,300 Z" fill="#1d2630"/>
+  <line x1="80" y1="90" x2="720" y2="90" stroke="#78b7bb" stroke-width="2" stroke-dasharray="8,6"/>
+  <circle cx="220" cy="90" r="10" fill="#c99a3c"/>
+  <circle cx="400" cy="90" r="10" fill="#78b7bb"/>
+  <circle cx="580" cy="90" r="10" fill="#c99a3c"/>
+  <text x="400" y="262" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#eceff4" text-anchor="middle" letter-spacing="2">WING II: CHIRAL NETWORK &amp; EXPEDITION</text>
+</svg>

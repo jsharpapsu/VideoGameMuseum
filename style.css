@@ -1,0 +1,201 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #111317;
+    color: #eceff4;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.65;
+}
+
+header {
+    background-color: #1b2028;
+    border-bottom: 3px solid #c99a3c;
+    padding: 1.75rem 2rem;
+    text-align: center;
+}
+
+header p.kicker {
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #c99a3c;
+    margin-bottom: 0.4rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    letter-spacing: 1.5px;
+    color: #ffffff;
+}
+
+nav {
+    background-color: #161920;
+    border-bottom: 1px solid #2d3440;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 0.9rem 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav a {
+    color: #d8dee9;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 0.35rem 0.7rem;
+    border: 1px solid transparent;
+}
+
+nav a:hover, nav a.active {
+    color: #c99a3c;
+    border-color: #c99a3c;
+}
+
+main {
+    max-width: 960px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+.banner-box {
+    background-color: #181c24;
+    border: 1px solid #2e3644;
+    padding: 1.75rem;
+    margin-bottom: 2rem;
+}
+
+.banner-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid #3c4658;
+    margin-bottom: 1.25rem;
+}
+
+.banner-box h2 {
+    font-size: 1.6rem;
+    color: #ffffff;
+    margin-bottom: 0.75rem;
+}
+
+.exhibit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.exhibit-card {
+    background-color: #181c24;
+    border: 1px solid #2e3644;
+    padding: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.exhibit-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid #3c4658;
+    margin-bottom: 1rem;
+}
+
+.exhibit-card .wing-label {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #c99a3c;
+    margin-bottom: 0.35rem;
+}
+
+.exhibit-card h3 {
+    font-size: 1.25rem;
+    color: #ffffff;
+    margin-bottom: 0.6rem;
+}
+
+.exhibit-card p {
+    font-size: 0.98rem;
+    color: #cbd2de;
+    margin-bottom: 1.1rem;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #c99a3c;
+    color: #111317;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 0.88rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 0.65rem 1.1rem;
+    border: 1px solid #c99a3c;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: #c99a3c;
+}
+
+.plaque {
+    background-color: #181c24;
+    border-left: 4px solid #c99a3c;
+    border-top: 1px solid #2e3644;
+    border-right: 1px solid #2e3644;
+    border-bottom: 1px solid #2e3644;
+    padding: 1.4rem;
+    margin-bottom: 1.5rem;
+}
+
+.plaque h3 {
+    font-size: 1.2rem;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+.meta-list {
+    list-style: none;
+    background-color: #161920;
+    border: 1px solid #2e3644;
+    padding: 1.1rem 1.4rem;
+    margin-bottom: 1.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.95rem;
+}
+
+.meta-list li {
+    padding: 0.3rem 0;
+    border-bottom: 1px solid #252b36;
+}
+
+.meta-list li:last-child {
+    border-bottom: none;
+}
+
+.meta-list strong {
+    color: #c99a3c;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 3rem;
+    border-top: 1px solid #2d3440;
+    color: #9aa3b2;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.88rem;
+}
